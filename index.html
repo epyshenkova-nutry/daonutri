@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daonutri — нутрициология | Женя</title>
+  <meta name="description" content="Персональные рекомендации питания. Первичная консультация бесплатно.">
+  <style>
+    :root {--bg:#fff;--text:#111;--muted:#6b7280;--accent:#ff7a18;--border:#e5e7eb;--radius:14px;--shadow:0 10px 30px rgba(0,0,0,.07);--maxw:1200px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+    .btn{display:inline-block;background:var(--accent);color:#fff;padding:1rem 1.4rem;border-radius:999px;font-weight:700;box-shadow:0 10px 24px rgba(255,122,24,.28)}
+    .btn:hover{opacity:.9}
+    /* HERO */
+    .hero{min-height:86vh;display:grid;place-items:center;position:relative;text-align:center;overflow:hidden}
+    .hero::before{content:"";position:absolute;inset:-20%;
+      background:
+        radial-gradient(60rem 60rem at 80% -10%, rgba(255,122,24,.18), transparent 60%),
+        radial-gradient(50rem 50rem at -10% 110%, rgba(255,170,108,.18), transparent 60%),
+        linear-gradient(180deg,#fff7f0 0%, #ffffff 55%);
+      z-index:-1}
+    h1{font-size:clamp(2rem,4vw+1rem,3.2rem);margin:1rem 0 .6rem;letter-spacing:-.02em}
+    .sub{color:var(--muted);max-width:800px;margin:0 auto}
+    /* Sections */
+    section{padding:56px 0}
+    h2{font-size:1.8rem;margin:.2rem 0 1rem}
+    .grid{display:grid;gap:16px}
+    @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card{border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);background:#fff}
+    /* Footer */
+    footer{padding:24px 0;border-top:1px solid var(--border);color:#6b7280}
+    .links a{color:var(--accent);font-weight:600}
+    .links a:hover{opacity:.85}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Питание, которое работает в жизни</h1>
+      <p class="sub">Персональные рекомендации, мягкие изменения и поддержка. Первичная консультация — бесплатно.</p>
+      <p style="margin-top:16px"><a class="btn" href="#contact">Записаться</a></p>
+    </div>
+  </header>
+
+  <section class="container" id="services">
+    <h2>Услуги</h2>
+    <div class="grid">
+      <div class="card"><strong>Первичная консультация — бесплатно</strong><br>20–30 минут онлайн: цели, привычки, ограничения, ожидания.</div>
+      <div class="card"><strong>Индивидуальное сопровождение — 1 месяц</strong><br>Персональный план и рекомендации, 4 созвона по 60 минут, поддержка.</div>
+      <div class="card"><strong>Персонализированный план питания</strong><br>Под любые задачи: снижение веса, аутоиммунные, GAPS и др.</div>
+    </div>
+  </section>
+
+  <section class="container" id="contact">
+    <h2>Контакты</h2>
+    <p class="links">
+      Telegram: <a href="https://t.me/dao_nutry" target="_blank">@dao_nutry</a><br>
+      WhatsApp: <a href="https://wa.me/420722404370" target="_blank">+420 722 404 370</a><br>
+      Email: <a href="mailto:epyshenkova@gmail.com">epyshenkova@gmail.com</a>
+    </p>
+  </section>
+
+  <footer class="container">© 2025 Женя • Daonutri</footer>
+</body>
+</html>
